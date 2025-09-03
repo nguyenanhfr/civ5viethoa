@@ -1,7 +1,9 @@
 Sid Meier's Civilization V Việt hóa
-Sorry anh em vì hơi nhầm mục một chút. Nhưng mình thích dòng game này mà tìm mãi ko có ai dịch game Sid Meier's Civilization 5 cả nên mình quyết định tự làm luôn.
+Mình thích dòng game này mà tìm mãi ko có ai dịch game Sid Meier's Civilization 5 cả nên mình quyết định tự làm luôn.
+
 Mình dùng google dịch và chuẩn ngữ lại một chút bằng tay nên đủ để hiểu thôi chứ ko được chuẩn 100% đâu nhé
 Anh em cứ tải game bản mới nhất là được
+
 ⚠️ Lưu ý:
 Mình dịch từ tiếng Pháp → Tiếng Việt để tránh lỗi font.
 Vì vậy, anh em cần đổi ngôn ngữ game sang Tiếng Pháp thì bản Việt hóa mới chạy chuẩn nhé.
