@@ -24,3 +24,8 @@ Mình gửi kèm thêm mod Vietnam bên trong luôn cho anh em nào cần dùng.
 
 
 ![001](https://github.com/user-attachments/assets/d5afbe49-dcd2-4a87-bf84-54510366f8a1)
+![Civ5Screen0003](https://github.com/user-attachments/assets/97a46c91-a292-41dd-9255-a173401282f3)
+![20250903144903_1](https://github.com/user-attachments/assets/518b3ee0-a49b-4f1d-aed0-7d6557b16c9b)
+![20250903144838_1](https://github.com/user-attachments/assets/46e8698d-b279-417d-9aba-f53df24cf72a)
+![20250903143813_1](https://github.com/user-attachments/assets/3cd2652f-b00b-435c-bcc6-66c36796904a)
+![002](https://github.com/user-attachments/assets/870f967d-318e-4226-a41a-3a1843c4664e)
