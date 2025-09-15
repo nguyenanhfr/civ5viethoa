@@ -9,7 +9,7 @@ Mình dịch từ tiếng Pháp → Tiếng Việt để tránh lỗi font.
 Vì vậy, anh em cần đổi ngôn ngữ game sang Tiếng Pháp thì bản Việt hóa mới chạy chuẩn nhé.
 🔧 Hướng dẫn cài đặt
 👉 B1: Tải file Việt hóa về.
-
+https://drive.google.com/drive/folders/12AW0I1zhWnhumMld2HdPk_zq-qPXBw9C?usp=sharing
 👉 B2: Giải nén → Copy toàn bộ file → Dán đè vào thư mục cài game.
 👉 B3: Chỉnh file config.ini của game sang ngôn ngữ Tiếng Pháp:
 📂 Vị trí file:
